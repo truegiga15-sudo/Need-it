@@ -4,7 +4,7 @@ The `mlagents_envs` Python package is part of the
 [ML-Agents Toolkit](https://github.com/Unity-Technologies/ml-agents).
 `mlagents_envs` provides three Python APIs that allows direct interaction with the
 Unity game engine:
-- A single agent API (Gym API)
+- A single agent API (Gymnasium API)
 - A gym-like multi-agent API (PettingZoo API)
 - A low-level API (LLAPI)
 
@@ -26,6 +26,7 @@ See
 - [Gym API Guide](../com.unity.ml-agents/Documentation~/Python-Gym-API.md)
 - [PettingZoo API Guide](../com.unity.ml-agents/Documentation~/Python-PettingZoo-API.md)
 - [Python API Guide](../com.unity.ml-agents/Documentation~/Python-LLAPI.md)
+
 
 for more information on how to use the API to interact with a Unity environment.
 
